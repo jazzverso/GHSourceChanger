@@ -1,4 +1,6 @@
-![Logo](images/logo.png)
+<p align="center">
+  <img src="images/logo.png" alt="Logo" width="50%">
+</p>
 
 # GH Source Changer
 
@@ -48,15 +50,15 @@ python change_gh_source.py
 
 You'll be prompted for:
 1. A file or folder path (you can just drag and drop the folder onto the window and press enter)
-   ![Step 1 CMD](images/step-1.png)
+<img src="images/step-1.png" alt="Step 1 CMD" width="75%">
 2. Whether to scan subfolders
-   ![Step 2 CMD](images/step-2.png)
+<img src="images/step-2.png" alt="Step 2 CMD" width="75%">
 3. A Title ID preset, hex value, or blank to list current metadata
-   ![Step 3 CMD](images/step-3.png)
+<img src="images/step-3.png" alt="Step 3 CMD" width="75%">
 4. An optional custom Title Name (leave blank to use the preset name)
-   ![Step 4 CMD](images/step-4.png)
+<img src="images/step-4.png" alt="Step 4 CMD" width="75%">
 5. Whether to create `.bak` backups before modifying
-    ![Step 5 CMD](images/step-5.png)
+<img src="images/step-5.png" alt="Step 5 CMD" width="75%">
 
 It should finish in seconds depending on the size of your folder.
 
