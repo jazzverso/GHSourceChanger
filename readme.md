@@ -1,3 +1,5 @@
+![Logo](images/logo.png)
+
 # GH Source Changer
 
 A lightweight Python script that batch-updates the STFS **Title ID** (`0x360`) and **Title Name** (`0x1691`) on Xbox 360 `LIVE`, `PIRS`, and `CON ` packages so custom songs and setlists are neatly grouped inside the **[**Guitar Hero Warriors of Rock Ultimate Edition Launcher**](https://github.com/ElGuslml/GHWoR-Ultimate-Edition)**.
