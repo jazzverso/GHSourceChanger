@@ -32,7 +32,7 @@ Every game, prototype, and custom pack sits in its own clean, toggleable group.
 ![After organizing DLC folder — part 2](images/after-2.png)
 
 
-## Features
+## 🪄 Features
 
 - **Zero external dependencies** — uses only the Python 3 standard library (`argparse`, `pathlib`, `shutil`, `struct`, `sys`).
 - **Batch & recursive scanning** — point it at a single file or an entire folder tree.
@@ -76,7 +76,7 @@ It should finish in seconds depending on the size of your folder.
 python change_gh_source.py [options] <path> [path ...]
 ```
 
-#### Options
+#### 📄 Options
 
 | Flag | Long Flag | Description |
 | --- | --- | --- |
@@ -87,7 +87,7 @@ python change_gh_source.py [options] <path> [path ...]
 | `-l` | `--list-only` | Display current Title IDs and names without making changes. |
 | `-n` | `--dry-run` | Preview what would change without writing to disk. |
 
-#### Examples
+#### 📦 Examples
 
 List current metadata for all STFS packages in a folder:
 
@@ -113,7 +113,7 @@ Assign a custom Title ID and display name:
 python change_gh_source.py -t 0x4156FFFF -s "Warriors of Rock Customs" "D:\....\Customs" (Use your own path)
 ```
 
-## 🎯 Built-in Title ID Presets
+## 🧩 Built-in Title ID Presets
 
 Official retail Title IDs are used where applicable; custom group IDs use the `0x4156FFFx` range.
 
@@ -140,7 +140,7 @@ Official retail Title IDs are used where applicable; custom group IDs use the `0
 | `djh2` | `0x4156FFF2` | DJ Hero 2 |
 | `custom` | `0x4156FFFF` | Customs |
 
-## ️️ How It Works
+## ️️⚙️ How It Works
 
 For every valid STFS package (`LIVE`, `PIRS`, or `CON ` header), the script updates:
 
@@ -149,7 +149,7 @@ For every valid STFS package (`LIVE`, `PIRS`, or `CON ` header), the script upda
 
 Files that don't match those headers or already have the `.bak` extension are skipped automatically.
 
-## License / Credit
+## 🎓 License / Credit
 
 Licensed under the [GPL-3.0 License](LICENSE).
 
