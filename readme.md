@@ -45,7 +45,7 @@ python change_gh_source.py
 ```
 
 You'll be prompted for:
-1. A file or folder path
+1. A file or folder path (you can just drag and drop the folder onto the window and press enter)
 2. Whether to scan subfolders
 3. A Title ID preset, hex value, or blank to list current metadata
 4. An optional custom Title Name (leave blank to use the preset name)
