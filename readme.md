@@ -73,25 +73,25 @@ python change_gh_source.py [options] <path> [path ...]
 List current metadata for all STFS packages in a folder:
 
 ```bash
-python change_gh_source.py -l "D:\Guitar Hero Collection\GH DLC"
+python change_gh_source.py -l "D:\....\GH DLC" (Use your own path)
 ```
 
 Preview assigning a folder of customs to **Guitar Hero III: Legends of Rock**:
 
 ```bash
-python change_gh_source.py -t gh3 -r -n "D:\Guitar Hero Collection\GH DLC\GH3"
+python change_gh_source.py -t gh3 -r -n "D:\....\GH3" (Use your own path)
 ```
 
 Update a folder to **Guitar Hero World Tour** with `.bak` backups:
 
 ```bash
-python change_gh_source.py -t ghwt -r -b "D:\Guitar Hero Collection\GH DLC\GHWT"
+python change_gh_source.py -t ghwt -r -b "D:\....\GHWT" (Use your own path)
 ```
 
 Assign a custom Title ID and display name:
 
 ```bash
-python change_gh_source.py -t 0x4156FFFF -s "Clone Hero Customs" "D:\My Customs"
+python change_gh_source.py -t 0x4156FFFF -s "Warriors of Rock Customs" "D:\....\Customs" (Use your own path)
 ```
 
 ## Built-in Title ID Presets
@@ -132,4 +132,4 @@ Files that don't match those headers or already have the `.bak` extension are sk
 
 ## License / Credit
 
-Created by **Jazzverso**.
+Created by **Jazzverso**
