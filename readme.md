@@ -1,42 +1,55 @@
-# GH Source Changer
+&lt;div align=&quot;center&quot;&gt;
 
-A lightweight Python script that batch-updates the STFS **Title ID** (`0x360`) and **Title Name** (`0x1691`) on Xbox 360 `LIVE`, `PIRS`, and `CON ` packages so custom songs and setlists are neatly grouped inside the **[**Guitar Hero Warriors of Rock Ultimate Edition Launcher**](https://github.com/ElGuslml/GHWoR-Ultimate-Edition)**.
+# 🎸 GH Source Changer
 
-![Script CMD Window](images/script.png)
+**Organize your Guitar Hero Xbox 360 DLC & custom songs by game inside the launcher.**
+
+[License: GPL v3](https://www.google.com/search?q=LICENSE)
+[](https://www.python.org/)
+[](#features)
+[](#requirements)
+
+[Before & After](#-before--after) • [Quick Start](#-usage) • [Presets](#-built-in-title-id-presets) • [How It Works](#️-how-it-works) • [License](#-license--credit)
+
+&lt;/div&gt;
+
+---
+
+A lightweight Python script that batch-updates the STFS **Title ID** (`0x360`) and **Title Name** (`0x1691`) on Xbox 360 `LIVE`, `PIRS`, and `CON ` packages so custom songs and setlists are neatly grouped inside the [**Guitar Hero: Warriors of Rock — Ultimate Edition Launcher**](https://github.com/ElGuslml/GHWoR-Ultimate-Edition).
 
 Instead of dumping hundreds of customs under **Guitar Hero: Warriors of Rock**, you can tag each folder or package with its actual source game (or a generic `Customs` group) and toggle entire setlists on or off in seconds.
 
-## Before & After
 
-### Before
-Almost every custom track gets lumped into **Guitar Hero: Warriors of Rock** (570+ packages in testing), making it painful to tell which setlist is which.
 
-![Before organizing DLC folder](images/before.png)
+> [!TIP]
+> **New to command-line tools?** Just double-click or run `python change_gh_source.py` with no arguments to launch **Interactive Mode**—you can drag and drop your folder straight onto the window.
 
-### After
-Every game, prototype, and custom pack sits in its own clean, toggleable group.
+## ✨ Before & After
 
-![After organizing DLC folder — part 1](images/after-1.png)
-![After organizing DLC folder — part 2](images/after-2.png)
+Almost every custom track gets lumped into **Guitar Hero: Warriors of Rock** (570+ packages in testing), making it painful to tell which setlist is which. After running the script, every game, prototype, and custom pack sits in its own clean, toggleable group.
 
+| Before | After |
+| :---: | :---: |
+|  | <br> |
 
 ## Features
 
 - **Zero external dependencies** — uses only the Python 3 standard library (`argparse`, `pathlib`, `shutil`, `struct`, `sys`).
 - **Batch & recursive scanning** — point it at a single file or an entire folder tree.
-- **Interactive mode** — just run the script with no arguments and follow the prompts.
+- **Interactive mode** — run the script with no arguments and follow the prompts.
 - **20 built-in presets** — covers the Guitar Hero, Band Hero, and DJ Hero franchises plus a `custom` bucket.
 - **Safe editing** — supports `--dry-run` previews and optional `.bak` backups before modifying files.
 - **Automatic name matching** — passing a preset Title ID automatically fills in the matching Title Name unless you override it with `--source`.
 - **Windows-friendly console output** — reconfigures stdout with `errors="replace"` to prevent `UnicodeEncodeError` crashes on `cp1252`.
 
-## Requirements
+## 📋 Requirements
 
-- Python **3.10+** (uses `int | None` union type syntax)
+- **Python 3.10+** (uses `int | None` union type syntax)
+- No extra `pip` packages required
 
-## Usage
+## 🚀 Usage
 
-### Interactive Mode (Recommended)
+### Interactive Mode
 
 Run the script with no arguments:
 
@@ -45,18 +58,20 @@ python change_gh_source.py
 ```
 
 You'll be prompted for:
-1. A file or folder path (you can just drag and drop the folder onto the window and press enter)
-   ![Step 1 CMD](images/step-1.png)
-2. Whether to scan subfolders
-   ![Step 2 CMD](images/step-2.png)
-3. A Title ID preset, hex value, or blank to list current metadata
-   ![Step 3 CMD](images/step-3.png)
-4. An optional custom Title Name (leave blank to use the preset name)
-   ![Step 4 CMD](images/step-4.png)
-5. Whether to create `.bak` backups before modifying
-    ![Step 5 CMD](images/step-5.png)
 
-It should finish in seconds depending on the size of your folder.
+1. **A file or folder path** (you can drag and drop the folder onto the window and press Enter)
+   
+2. **Whether to scan subfolders**
+   
+3. **A Title ID preset, hex value, or blank** to list current metadata
+   
+4. **An optional custom Title Name** (leave blank to use the preset name)
+   
+5. **Whether to create `.bak` backups** before modifying
+   
+
+> [!IMPORTANT]
+> Keep **`.bak` backups enabled** on your first run (or preview changes with `--dry-run`) until you're happy with how your packages show up in the launcher.
 
 ### Command-Line Mode
 
@@ -80,28 +95,28 @@ python change_gh_source.py [options] <path> [path ...]
 List current metadata for all STFS packages in a folder:
 
 ```bash
-python change_gh_source.py -l "D:\....\GH DLC" (Use your own path)
+python change_gh_source.py -l "D:\...\GH DLC"
 ```
 
 Preview assigning a folder of customs to **Guitar Hero III: Legends of Rock**:
 
 ```bash
-python change_gh_source.py -t gh3 -r -n "D:\....\GH3" (Use your own path)
+python change_gh_source.py -t gh3 -r -n "D:\...\GH3"
 ```
 
 Update a folder to **Guitar Hero World Tour** with `.bak` backups:
 
 ```bash
-python change_gh_source.py -t ghwt -r -b "D:\....\GHWT" (Use your own path)
+python change_gh_source.py -t ghwt -r -b "D:\...\GHWT"
 ```
 
 Assign a custom Title ID and display name:
 
 ```bash
-python change_gh_source.py -t 0x4156FFFF -s "Warriors of Rock Customs" "D:\....\Customs" (Use your own path)
+python change_gh_source.py -t 0x4156FFFF -s "Warriors of Rock Customs" "D:\...\Customs"
 ```
 
-## Built-in Title ID Presets
+## 🎯 Built-in Title ID Presets
 
 Official retail Title IDs are used where applicable; custom group IDs use the `0x4156FFFx` range.
 
@@ -128,7 +143,7 @@ Official retail Title IDs are used where applicable; custom group IDs use the `0
 | `djh2` | `0x4156FFF2` | DJ Hero 2 |
 | `custom` | `0x4156FFFF` | Customs |
 
-## How It Works
+## ⚙️ How It Works
 
 For every valid STFS package (`LIVE`, `PIRS`, or `CON ` header), the script updates:
 
@@ -137,12 +152,18 @@ For every valid STFS package (`LIVE`, `PIRS`, or `CON ` header), the script upda
 
 Files that don't match those headers or already have the `.bak` extension are skipped automatically.
 
-## License / Credit
+## 🐞 Found a Problem?
 
-Licensed under the [GPL-3.0 License](LICENSE).
+Open an \[suspicious link removed\] and include:
+- Which command or interactive step you ran
+- The exact console output or error message
 
-Created by **Jazzverso**
+## 🤖 A Note About AI
 
-####AI Usage Disclosure
+This script was built and bug-tested by **Jazzverso** with assistance from Gemini.
 
-This script was built and bug tested by Jazzverso with assistance from Gemini
+## 📜 License & Credit
+
+Licensed under the [GPL-3.0 License](https://www.google.com/search?q=LICENSE) — created by **Jazzverso**.
+
+This tool is not affiliated with or endorsed by Activision, Neversoft, or Microsoft.
