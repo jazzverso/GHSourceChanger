@@ -132,4 +132,9 @@ Files that don't match those headers or already have the `.bak` extension are sk
 
 ## License / Credit
 
+Licensed under the [GPL-3.0 License](LICENSE).
+
 Created by **Jazzverso**
+
+AI Disclosure
+This script was built and bug tested by Jazzverso with assistance from Gemini
