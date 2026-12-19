@@ -9,12 +9,13 @@ Instead of dumping hundreds of customs under **Guitar Hero: Warriors of Rock**, 
 ### Before
 Almost every custom track gets lumped into **Guitar Hero: Warriors of Rock** (570+ packages in testing), making it painful to tell which setlist is which.
 
-
+![Before organizing DLC folder](images/before.png)
 
 ### After
 Every game, prototype, and custom pack sits in its own clean, toggleable group.
 
-
+![After organizing DLC folder — part 1](images/after-1.png)
+![After organizing DLC folder — part 2](images/after-2.png)
 
 
 ## Features
