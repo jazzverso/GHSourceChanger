@@ -155,9 +155,9 @@ Licensed under the [GPL-3.0 License](LICENSE).
 
 Created by **Jazzverso**
 
-## 🤖 A Note About AI
+## 🤖 About AI Usage
 
 This script was built and bug-tested by **Jazzverso** with assistance from Gemini.
 
-
-This tool is not affiliated with or endorsed by Activision, Neversoft, or Microsoft.
+## ⚠️ Disclaimer
+*This tool is not affiliated with or endorsed by Activision, Neversoft, or Microsoft.*
