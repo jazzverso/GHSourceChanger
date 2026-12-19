@@ -2,7 +2,16 @@
   <img src="images/logo.png" alt="Logo" width="500">
 </p>
 
-# GH Source Changer
+# 🎸 GH Source Changer
+
+**Organize your Guitar Hero Xbox 360 DLC & custom songs by game inside the launcher.**
+
+[License: GPL v3](https://www.google.com/search?q=LICENSE)
+[](https://www.python.org/)
+[](#features)
+[](#requirements)
+
+[Before & After](#-before--after) • [Quick Start](#-usage) • [Presets](#-built-in-title-id-presets) • [How It Works](#️-how-it-works) • [License](#-license--credit)
 
 A lightweight Python script that batch-updates the STFS **Title ID** (`0x360`) and **Title Name** (`0x1691`) on Xbox 360 `LIVE`, `PIRS`, and `CON ` packages so custom songs and setlists are neatly grouped inside the **[**Guitar Hero Warriors of Rock Ultimate Edition Launcher**](https://github.com/ElGuslml/GHWoR-Ultimate-Edition)**.
 
@@ -10,7 +19,7 @@ A lightweight Python script that batch-updates the STFS **Title ID** (`0x360`) a
 
 Instead of dumping hundreds of customs under **Guitar Hero: Warriors of Rock**, you can tag each folder or package with its actual source game (or a generic `Customs` group) and toggle entire setlists on or off in seconds.
 
-## Before & After
+## ✨ Before & After
 
 ### Before
 Almost every custom track gets lumped into **Guitar Hero: Warriors of Rock** (570+ packages in testing), making it painful to tell which setlist is which.
@@ -34,11 +43,11 @@ Every game, prototype, and custom pack sits in its own clean, toggleable group.
 - **Automatic name matching** — passing a preset Title ID automatically fills in the matching Title Name unless you override it with `--source`.
 - **Windows-friendly console output** — reconfigures stdout with `errors="replace"` to prevent `UnicodeEncodeError` crashes on `cp1252`.
 
-## Requirements
+## 📋Requirements
 
 - Python **3.10+** (uses `int | None` union type syntax)
 
-## Usage
+## 🚀 Usage
 
 ### Interactive Mode (Recommended)
 
@@ -105,7 +114,7 @@ Assign a custom Title ID and display name:
 python change_gh_source.py -t 0x4156FFFF -s "Warriors of Rock Customs" "D:\....\Customs" (Use your own path)
 ```
 
-## Built-in Title ID Presets
+## 🎯 Built-in Title ID Presets
 
 Official retail Title IDs are used where applicable; custom group IDs use the `0x4156FFFx` range.
 
@@ -132,7 +141,7 @@ Official retail Title IDs are used where applicable; custom group IDs use the `0
 | `djh2` | `0x4156FFF2` | DJ Hero 2 |
 | `custom` | `0x4156FFFF` | Customs |
 
-## How It Works
+## ️️ How It Works
 
 For every valid STFS package (`LIVE`, `PIRS`, or `CON ` header), the script updates:
 
@@ -147,6 +156,9 @@ Licensed under the [GPL-3.0 License](LICENSE).
 
 Created by **Jazzverso**
 
-####AI Usage Disclosure
+## 🤖 A Note About AI
 
-This script was built and bug tested by Jazzverso with assistance from Gemini
+This script was built and bug-tested by **Jazzverso** with assistance from Gemini.
+
+
+This tool is not affiliated with or endorsed by Activision, Neversoft, or Microsoft.
