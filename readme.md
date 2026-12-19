@@ -143,5 +143,6 @@ Licensed under the [GPL-3.0 License](LICENSE).
 
 Created by **Jazzverso**
 
-AI Disclosure
+####AI Usage Disclosure
+
 This script was built and bug tested by Jazzverso with assistance from Gemini
