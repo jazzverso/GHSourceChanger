@@ -6,12 +6,11 @@
 
 **Organize your Guitar Hero Xbox 360 DLC & custom songs by game inside the launcher.**
 
-[License: GPL v3](https://www.google.com/search?q=LICENSE)
-[](https://www.python.org/)
-[](#features)
-[](#requirements)
-
-[Before & After](#-before--after) • [Quick Start](#-usage) • [Presets](#-built-in-title-id-presets) • [How It Works](#️-how-it-works) • [License](#-license--credit)
+[![Before & After](https://img.shields.io/badge/JUMP%20TO-BEFORE%20%26%20AFTER-FF6B1A?style=for-the-badge)](#-before--after)
+[![Quick Start](https://img.shields.io/badge/JUMP%20TO-QUICK%20START-C2410C?style=for-the-badge)](#-usage)
+[![Presets](https://img.shields.io/badge/JUMP%20TO-PRESETS-B91C1C?style=for-the-badge)](#-built-in-title-id-presets)
+[![How It Works](https://img.shields.io/badge/JUMP%20TO-HOW%20IT%20WORKS-3776AB?style=for-the-badge)](#%EF%B8%8F-how-it-works)
+[![License](https://img.shields.io/badge/VIEW-LICENSE-2E7D32?style=for-the-badge)](#-license--credit)
 
 A lightweight Python script that batch-updates the STFS **Title ID** (`0x360`) and **Title Name** (`0x1691`) on Xbox 360 `LIVE`, `PIRS`, and `CON ` packages so custom songs and setlists are neatly grouped inside the **[**Guitar Hero Warriors of Rock Ultimate Edition Launcher**](https://github.com/ElGuslml/GHWoR-Ultimate-Edition)**.
 
