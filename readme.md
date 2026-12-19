@@ -36,7 +36,7 @@ Every game, prototype, and custom pack sits in its own clean, toggleable group.
 
 ## Usage
 
-### Interactive Mode
+### Interactive Mode (Recommended)
 
 Run the script with no arguments:
 
@@ -46,10 +46,17 @@ python change_gh_source.py
 
 You'll be prompted for:
 1. A file or folder path (you can just drag and drop the folder onto the window and press enter)
+   ![Step 1 CMD](images/step-1.png)
 2. Whether to scan subfolders
+   ![Step 2 CMD](images/step-2.png)
 3. A Title ID preset, hex value, or blank to list current metadata
+   ![Step 3 CMD](images/step-3.png)
 4. An optional custom Title Name (leave blank to use the preset name)
+   ![Step 4 CMD](images/step-4.png)
 5. Whether to create `.bak` backups before modifying
+    ![Step 5 CMD](images/step-5.png)
+
+It should finish in seconds depending on the size of your folder.
 
 ### Command-Line Mode
 
