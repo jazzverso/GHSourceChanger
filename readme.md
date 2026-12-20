@@ -45,9 +45,46 @@ Every game, prototype, and custom pack sits in its own clean, toggleable group.
 
 ## 🚀 Usage
 
-### GUI
+## 🖥️ Desktop GUI (Recommended)
+
+No Python installation required — just download and run the **[**release**](https://github.com/jazzverso/GHSourceChanger/releases)**. `.exe`.
 
 
+![Guitar Hero Source Changer GUI](images/gui.png)
+
+### Features
+
+- **No setup required** — standalone Windows executable with a clean dark-mode interface.
+- **File & folder browser** — pick a single STFS package (`LIVE`, `PIRS`, or `CON `) or an entire folder with **Browse File** / **Browse Folder**.
+- **Recursive scanning & automatic backups** — toggle **Scan subfolders recursively** and **Create .bak backups** right from the main window.
+- **Built-in preset dropdown** — pick any of the 20 game presets (`gh1`, `gh2`, `gh80s`, `gh3`, `gha`, `ghwt`, `ghm`, `ghsh`, `gh5`, etc.) to auto-fill both **Title ID** and **Title Name**, or select `(keep / custom)` to enter your own values.
+- **Color-coded Output Log** — instant visual feedback for every file:
+  - `[INFO]` — current metadata from **Scan / List**
+  - `[DRY]` (yellow) — preview of changes from **Dry Run**
+  - `[DONE]` (green) — completed updates from **Apply Changes**
+- **Clear Log** button to reset the output window between batches.
+
+### How to Use
+
+1. **Select your target** — click **Browse Folder** (or **Browse File**) to pick the folder or package you want to update. Check **Scan subfolders recursively** if your songs are inside nested folders, and leave **Create .bak backups** checked if you want backup copies saved first.
+
+   <img src="images/gui-select-folder.png" alt="Select a target folder" width="800">
+
+2. **Choose a Preset (or enter custom values)** — open the **Preset** dropdown and select the source game (for example, `gh1`). This automatically fills in the matching **Title ID (hex or preset)** and **Title Name (max 64 chars)**, which you can still edit manually.
+
+   <img src="images/gui-choose-preset.png" alt="Choose a game preset" width="800">
+
+3. **Scan / List** *(optional)* — click **Scan / List** to inspect each package's current Title ID and Title Name without changing any files.
+
+   <img src="images/gui-scanlist.png" alt="Scan and list current metadata" width="800">
+
+4. **Dry Run** *(recommended)* — click **Dry Run** to preview the exact `old -> new` changes in yellow before writing to disk.
+
+   <img src="images/gui-dryrun.png" alt="Preview changes with Dry Run" width="800">
+
+5. **Apply Changes** — click **Apply Changes** to update all matching STFS packages. Green `[DONE]` lines confirm each file, followed by a summary count of updated, skipped, and errored files.
+
+   <img src="images/gui-run.png" alt="Apply changes and view results" width="800">
 
 ### Interactive Script (Intermediate)
 
