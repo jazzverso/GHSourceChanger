@@ -45,7 +45,11 @@ Every game, prototype, and custom pack sits in its own clean, toggleable group.
 
 ## 🚀 Usage
 
-### Interactive Mode (Recommended)
+### GUI
+
+
+
+### Interactive Script (Intermediate)
 
 Run the script with no arguments:
 
@@ -54,7 +58,7 @@ python change_gh_source.py
 ```
 
 You'll be prompted for:
-1. A file or folder path (you can just drag and drop the folder onto the window and press enter)
+1. A file or folder path (you can just drag and drop the fild / folder onto the window and press enter)
 <img src="images/step-1.png" alt="Step 1 CMD" width="800">
 2. Whether to scan subfolders
 <img src="images/step-2.png" alt="Step 2 CMD" width="800">
@@ -64,10 +68,12 @@ You'll be prompted for:
 <img src="images/step-4.png" alt="Step 4 CMD" width="800">
 5. Whether to create `.bak` backups before modifying
 <img src="images/step-5.png" alt="Step 5 CMD" width="800">
+6. It runs on all files in the specified folder or converts the singular file you chose.
+<img src="images/step-6.png" alt="Step 6 CMD" width="800">
 
 It should finish in seconds depending on the size of your folder.
 
-### Command-Line Mode
+### Command-Line Mode (Advanced - Not Recommended)
 
 ```bash
 python change_gh_source.py [options] <path> [path ...]
