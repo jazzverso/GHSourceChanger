@@ -6,9 +6,9 @@
 
 **Organize your Guitar Hero Xbox 360 DLC & custom songs by game inside the launcher.**
 
-[![Quick Start](https://img.shields.io/badge/JUMP%20TO-QUICK%20START-C2410C?style=for-the-badge)](#-usage)
+[![Quick Start](https://img.shields.io/badge/QUICK%20START-C2410C?style=for-the-badge)](#-usage)
 [![License](https://img.shields.io/badge/VIEW-LICENSE-2E7D32?style=for-the-badge)](#-license--credit)
-  <a href="[https://github.com/ElGuslml/GHWoR-Ultimate-Edition/r](https://github.com/jazzverso/GHSourceChanger/releases"><img alt="Downloads" src="[https://img.shields.io/github/downloads/ElGuslml/GHWoR-Ultimate-Edition/total](https://github.com/jazzverso/GHSourceChanger/)?style=for-the-badge&label=Downloads&color=30363d"></a>
+[![Downloads](https://img.shields.io/github/downloads/jazzverso/GHSourceChanger/total?style=for-the-badge&color=2D333B)](https://github.com/jazzverso/GHSourceChanger/releases)
 
 A lightweight GUI or Python script that batch-updates the STFS **Title ID** (`0x360`) and **Title Name** (`0x1691`) on Xbox 360 `LIVE`, `PIRS`, and `CON ` packages so custom songs and setlists are neatly grouped inside the **[**Guitar Hero Warriors of Rock Ultimate Edition Launcher**](https://github.com/ElGuslml/GHWoR-Ultimate-Edition)**.
 
