@@ -8,6 +8,7 @@
 
 [![Quick Start](https://img.shields.io/badge/JUMP%20TO-QUICK%20START-C2410C?style=for-the-badge)](#-usage)
 [![License](https://img.shields.io/badge/VIEW-LICENSE-2E7D32?style=for-the-badge)](#-license--credit)
+  <a href="[https://github.com/ElGuslml/GHWoR-Ultimate-Edition/r](https://github.com/jazzverso/GHSourceChanger/releases"><img alt="Downloads" src="[https://img.shields.io/github/downloads/ElGuslml/GHWoR-Ultimate-Edition/total](https://github.com/jazzverso/GHSourceChanger/)?style=for-the-badge&label=Downloads&color=30363d"></a>
 
 A lightweight GUI or Python script that batch-updates the STFS **Title ID** (`0x360`) and **Title Name** (`0x1691`) on Xbox 360 `LIVE`, `PIRS`, and `CON ` packages so custom songs and setlists are neatly grouped inside the **[**Guitar Hero Warriors of Rock Ultimate Edition Launcher**](https://github.com/ElGuslml/GHWoR-Ultimate-Edition)**.
 
@@ -41,6 +42,14 @@ Every game, prototype, and custom pack sits in its own clean, toggleable group.
 ## 📋Requirements
 
 - Python **3.10+** (uses `int | None` union type syntax)
+
+  > [!IMPORTANT]
+> **💿 You need your own legally dumped files.** This tool was created in a clean room and does not include any game source code, copyrighted code, or game files — and never will.
+>
+> - All Xbox 360 packages, DLC, and song files must be legally dumped and supplied by you from copies you own.
+> - This tool only edits metadata headers (Title ID and Title Name) on files you already have.
+> - Please do not ask for game files, and do not share them or links to them.
+> - *This project is not affiliated with or endorsed by Activision, Neversoft, or Microsoft.*
 
 ## 🚀 Usage
 
