@@ -25,8 +25,7 @@ Almost every custom track gets lumped into **Guitar Hero: Warriors of Rock** (57
 ### After
 Every game, prototype, and custom pack sits in its own clean, toggleable group.
 
-![After organizing DLC folder — part 1](images/after-1.png)
-![After organizing DLC folder — part 2](images/after-2.png)
+![After organizing DLC folder — part 1](images/after.png)
 
 
 ## 🪄 Features
