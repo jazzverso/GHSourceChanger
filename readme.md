@@ -85,9 +85,8 @@ No Python installation required — just download and run the **[**release**](ht
 5. **Apply Changes** — click **Apply Changes** to update all matching STFS packages. Green `[DONE]` lines confirm each file, followed by a summary count of updated, skipped, and errored files.
 
    <img src="images/gui-run.png" alt="Apply changes and view results" width="800">
-
-
-## 🛠️ Build from Source (GUI `.exe`)
+   
+   ## 🛠️ Build from Source (GUI `.exe`)
 
 If you want to compile the Windows executable yourself instead of downloading the release `.exe`:
 
@@ -112,7 +111,7 @@ pyinstaller --noconfirm --clean --onefile --windowed --name "GHSourceChanger" `
   --add-data "logo.png;." `
   gh_source_gui.py
 
-### Interactive Script (Intermediate)
+#### Interactive Script (Intermediate)
 
 Run the script with no arguments:
 
