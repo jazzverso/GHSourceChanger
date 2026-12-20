@@ -9,7 +9,7 @@
 [![Quick Start](https://img.shields.io/badge/JUMP%20TO-QUICK%20START-C2410C?style=for-the-badge)](#-usage)
 [![License](https://img.shields.io/badge/VIEW-LICENSE-2E7D32?style=for-the-badge)](#-license--credit)
 
-A lightweight Python script that batch-updates the STFS **Title ID** (`0x360`) and **Title Name** (`0x1691`) on Xbox 360 `LIVE`, `PIRS`, and `CON ` packages so custom songs and setlists are neatly grouped inside the **[**Guitar Hero Warriors of Rock Ultimate Edition Launcher**](https://github.com/ElGuslml/GHWoR-Ultimate-Edition)**.
+A lightweight GUI or Python script that batch-updates the STFS **Title ID** (`0x360`) and **Title Name** (`0x1691`) on Xbox 360 `LIVE`, `PIRS`, and `CON ` packages so custom songs and setlists are neatly grouped inside the **[**Guitar Hero Warriors of Rock Ultimate Edition Launcher**](https://github.com/ElGuslml/GHWoR-Ultimate-Edition)**.
 
 ![Script CMD Window](images/script.png)
 
