@@ -116,7 +116,7 @@ pyinstaller --noconfirm --clean --onefile --windowed --name "GHSourceChanger" `
 When the build finishes, you'll find the standalone executable at:
 dist\GHSourceChanger.exe
 
-#### 📜 Interactive Script (Intermediate)
+  ## 📜 Interactive Script (Intermediate)
 
 Run the script with no arguments:
 
@@ -140,7 +140,7 @@ Run 'change_gh_source.py' You'll be prompted for:
 It runs on all files in the specified folder or converts the singular file you chose.
 It should finish in seconds depending on the size of your folder.
 
-### ⌨️ Command-Line Mode (Advanced - Not Recommended)
+  ## ⌨️ Command-Line Mode (Advanced - Not Recommended)
 
 ```bash
 python change_gh_source.py [options] <path> [path ...]
@@ -183,7 +183,7 @@ Assign a custom Title ID and display name:
 python change_gh_source.py -t 0x4156FFFF -s "Warriors of Rock Customs" "D:\....\Customs" (Use your own path)
 ```
 
-## 🧩 Built-in Title ID Presets
+#### 🧩 Built-in Title ID Presets
 
 Official retail Title IDs are used where applicable; custom group IDs use the `0x4156FFFx` range.
 
