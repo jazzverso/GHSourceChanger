@@ -109,7 +109,11 @@ pyinstaller --noconfirm --clean --onefile --windowed --name "GHSourceChanger" `
   --icon "app.ico" `
   --add-data "app.ico;." `
   --add-data "logo.png;." `
-  gh_source_gui.py
+  gh_source_gui.py```
+
+
+When the build finishes, you'll find the standalone executable at:
+dist\GHSourceChanger.exe
 
 #### Interactive Script (Intermediate)
 
