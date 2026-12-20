@@ -70,9 +70,7 @@ Run 'change_gh_source.py' You'll be prompted for:
 <img src="images/step-5.png" alt="Step 5 CMD" width="800">
 5. Whether to create `.bak` backups before modifying
 <img src="images/step-6.png" alt="Step 6 CMD" width="800">
-6. It runs on all files in the specified folder or converts the singular file you chose.
-
-
+It runs on all files in the specified folder or converts the singular file you chose.
 It should finish in seconds depending on the size of your folder.
 
 ### Command-Line Mode (Advanced - Not Recommended)
