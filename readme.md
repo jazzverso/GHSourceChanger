@@ -86,6 +86,32 @@ No Python installation required — just download and run the **[**release**](ht
 
    <img src="images/gui-run.png" alt="Apply changes and view results" width="800">
 
+
+## 🛠️ Build from Source (GUI `.exe`)
+
+If you want to compile the Windows executable yourself instead of downloading the release `.exe`:
+
+### Prerequisites
+
+- **Python 3.10+**
+- **PyInstaller** (`pip install pyinstaller`)
+- The following files in the same source folder:
+  - `gh_source_gui.py`
+  - 'change_gh_source.py'
+  - `app.ico`
+  - `logo.png`
+
+### Build Command (PowerShell)
+
+Open PowerShell inside the source folder and run:
+
+```powershell
+pyinstaller --noconfirm --clean --onefile --windowed --name "GHSourceChanger" `
+  --icon "app.ico" `
+  --add-data "app.ico;." `
+  --add-data "logo.png;." `
+  gh_source_gui.py
+
 ### Interactive Script (Intermediate)
 
 Run the script with no arguments:
